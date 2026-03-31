@@ -1,0 +1,41 @@
+:root{
+    --variavel-cor: #000000;
+}
+
+table {
+
+    --cor-borda: black;
+    --tipo-borda: solid;
+    --tamanho-borda: 1px;
+    --arredondamento: 0px;
+    border-radius: 20px;
+    padding: 10px;
+    
+}
+
+td {
+    border: var(--tamanho-borda) var(--tipo-borda) var(--cor-borda);
+    width: 100px;
+    height: 100px;
+    border-radius: var(--arredondamento);
+    text-align: center;
+    
+}
+
+body{
+    background-color: rgb(255, 255, 255) !important;
+    display: flex; justify-content: center; align-items: center;
+    height: 100%;
+}
+
+
+dados{
+    display: none;
+}
+
+html
+{
+    height: 100%;
+}
+
+
